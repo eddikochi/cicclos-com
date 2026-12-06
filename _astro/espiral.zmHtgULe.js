@@ -1,0 +1,1 @@
+export{t as criaEspiral}from"./espiral.CnHVa_yN.js";

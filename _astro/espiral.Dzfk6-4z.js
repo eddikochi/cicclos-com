@@ -1,1 +1,0 @@
-export{t as criaEspiral}from"./espiral.DRnXj9mq.js";
